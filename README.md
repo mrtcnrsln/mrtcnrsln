@@ -1,6 +1,6 @@
 ![Engineering Portfolio](https://capsule-render.vercel.app/api?type=rect&color=0:071F1B,50:103C32,100:1C5144&height=200&section=header&text=ENGINEERING%20PORTFOLIO&fontSize=40&fontColor=DCC58D&fontAlignY=42&desc=INFRASTRUCTURE%20%2F%20AUTOMATION%20%2F%20SECURITY%20%2F%20SOFTWARE&descSize=13&descAlignY=68&descColor=C6D7CC)
 
-<div align="center">PROJECTS · INFRASTRUCTURE · AUTOMATION · TECHNOLOGY</div>
+PROJECTS · INFRASTRUCTURE · AUTOMATION · TECHNOLOGY
 
 # 01 — SELECTED PROJECTS
 
@@ -13,12 +13,12 @@ Software products, infrastructure platforms and engineering solutions.
 | `JavaScript` `Yjs` `WebSocket` | `Next.js` `React` `PostgreSQL` |
 | [EXPLORE CODEV ↗](https://codev.mrtcnrsln.com) | [EXPLORE PLATFORM ↗](https://davetimigor.com) |
 
-| **03 / M-TV SIGNAGE** | **04 / B3LAB TOPLANTI** |
-|---|---|
-| **Digital Signage & Service Portal** | **Self-hosted Video Conferencing** |
-| Centralized internal service portal with live monitoring and controlled access. | Customized WebRTC conferencing with enterprise authentication and meeting controls. |
-| `Zabbix` `Keycloak` `LDAP` | `WebRTC` `MiroTalk` `Docker` |
-| Internal platform | Internal platform |
+| **03 / M-TV SIGNAGE** |
+|---|
+| **Digital Signage & Service Portal** |
+| A centralized portal for internal services, live service monitoring and controlled access. |
+| `Zabbix` `Keycloak` `LDAP` |
+| [VISIT MTV SIGNAGE ↗](https://mtvsignage.com) |
 
 ---
 
